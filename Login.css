@@ -1,0 +1,75 @@
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #d0ebff, #a7c7e7);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-title {
+  font-size: 38px;
+  font-weight: bold;
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+.login-card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-card h2 {
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+.login-card input {
+  display: block;
+  width: 250px;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.login-card button {
+  background-color: blue;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.login-card button:hover {
+  background-color: #0047b3;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.toggle {
+  margin-top: 15px;
+  color: #333;
+  font-size: 14px;
+}
+
+.toggle span {
+  color: blue;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
